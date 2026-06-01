@@ -2,5 +2,9 @@
   "framework": null,
   "buildCommand": "",
   "outputDirectory": ".",
-  "rewrites": [{"source": "/(.*)", "destination": "/index.html"}]
+  "rewrites": [
+    {"source": "/success", "destination": "/success.html"},
+    {"source": "/cancelled", "destination": "/cancelled.html"},
+    {"source": "/(.*)", "destination": "/index.html"}
+  ]
 }
