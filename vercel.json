@@ -3,6 +3,7 @@
   "buildCommand": "",
   "outputDirectory": ".",
   "rewrites": [
+    {"source": "/pay/phone/:phone", "destination": "https://clawmeetapi.shareos.ai/pay/phone/:phone"},
     {"source": "/success", "destination": "/success.html"},
     {"source": "/cancelled", "destination": "/cancelled.html"},
     {"source": "/(.*)", "destination": "/index.html"}
